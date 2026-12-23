@@ -1,5 +1,5 @@
 # Capstone
-All software for the LMU Sustainability Capstone 2024-2025, designing an automated solar panel that tracks the sun.
+All software for the LMU Sustainability Capstone 2024-2025, designing an automated solar panel that tracks the sun. The thesis of my Bachelor's degree.
 
 The repository is split into four sections. Resources are linked next to each section:
 - Connection between Actuator and Arduino (https://arduinogetstarted.com/tutorials/arduino-actuator-with-feedback)
